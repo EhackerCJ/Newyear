@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090c">
+<title>A New Year Wish — 2027 | Ayush Chandra Joshi</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{--bg:#08090c;--silver:#e6e8ed;--muted:#969ba5;--line:rgba(225,230,240,.17);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--silver);font-family:var(--sans);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background:radial-gradient(ellipse at 50% 42%,#424956 0%,transparent 54%),linear-gradient(125deg,#0c0e13,#06070a 60%,#101219);z-index:-2}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");z-index:-1}
+button{font:inherit;cursor:pointer}
+.intro{position:fixed;inset:0;z-index:10;background:#08090c;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .9s ease,visibility .9s ease}
+.intro.hide{opacity:0;visibility:hidden}
+.intro-inner{width:min(600px,100%);animation:fadeup 1.2s ease both}
+@keyframes fadeup{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.micro{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#8f96a2}
+.intro h1{font:400 clamp(40px,8vw,72px)/1.15 var(--serif);letter-spacing:-.035em;margin:30px 0 14px;color:#f1f2f4}
+.intro p{font-size:13px;line-height:1.8;color:#8f96a2;margin:0 auto 34px;max-width:370px}
+.enter{border:1px solid #9ca3af;background:transparent;color:#eef0f3;padding:15px 25px;letter-spacing:.16em;font-size:10px;text-transform:uppercase;transition:.3s}
+.enter:hover{background:#e7e9ed;color:#101216;border-color:#e7e9ed}
+.intro-foot{position:absolute;bottom:25px;left:0;right:0;color:#555c68;font-size:9px;letter-spacing:.2em}
+main{opacity:0;transition:opacity 1s ease;min-height:100vh}main.visible{opacity:1}
+header{height:76px;max-width:1120px;margin:auto;padding:0 30px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:9px;letter-spacing:.22em;color:#969ba5;text-transform:uppercase}
+header .mark{color:#e3e6ec;font-weight:600;letter-spacing:.18em}
+.hero{min-height:calc(100svh - 76px);display:flex;align-items:center;justify-content:center;text-align:center;padding:75px 22px 85px;position:relative}
+.hero-inner{max-width:900px;width:100%}
+.overline{font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:#aab0ba}
+.year{font:500 clamp(112px,27vw,300px)/.83 var(--serif);letter-spacing:-.085em;margin:35px 0 24px;background:linear-gradient(120deg,#fff 0%,#aeb4bf 34%,#f8f9fb 54%,#777f8c 100%);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:0 18px 80px #bfc8d51c;animation:yearin 1.5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes yearin{from{opacity:0;transform:translateY(28px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+.headline{font:400 clamp(27px,4.5vw,48px)/1.25 var(--serif);color:#f1f1ef;letter-spacing:-.02em}
+.message{max-width:570px;margin:22px auto 0;color:#a1a6b0;font-size:14px;line-height:2}
+.rule{width:48px;height:1px;background:linear-gradient(90deg,transparent,#d8dce3,transparent);margin:32px auto}
+.signature{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#d0d4dc}
+.share-row{margin-top:40px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.share{padding:14px 20px;border:1px solid #858c98;background:#e5e8ed;color:#111318;text-transform:uppercase;letter-spacing:.12em;font-size:9px;transition:.25s}
+.share:hover{background:white;transform:translateY(-2px)}
+.copy{background:transparent;color:#dce0e6;border-color:#515965}
+.bottom-note{position:absolute;bottom:26px;left:20px;right:20px;display:flex;justify-content:space-between;color:#5d6470;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+@media(max-width:600px){header{height:65px;padding:0 20px}.hero{min-height:calc(100svh - 65px);padding-top:55px}.year{margin:42px 0 30px}.message{font-size:13px}.bottom-note{font-size:8px}.intro-foot{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section class="intro" id="intro">
+ <div class="intro-inner">
+  <div class="micro">A LITTLE MOMENT FOR THE YEAR AHEAD</div>
+  <h1>Ready for a<br>fresh beginning?</h1>
+  <p>Leave the old behind. Make room for everything beautiful that is yet to come.</p>
+  <button class="enter" id="enter">Yes, let's begin&nbsp; ↗</button>
+ </div>
+ <div class="intro-foot">A NEW YEAR GREETING · 2027</div>
+</section>
+<main id="main">
+ <header><div class="mark">A / C J</div><div>A new chapter begins</div></header>
+ <section class="hero">
+  <div class="hero-inner">
+   <div class="overline">Wishing you a year of beautiful beginnings</div>
+   <div class="year">2027</div>
+   <div class="headline">May this year be your<br>most beautiful chapter yet.</div>
+   <div class="rule"></div>
+   <p class="message">May the days ahead bring you peace in your heart, light in your path, strength for every challenge and countless reasons to smile. May new opportunities find you, dreams move closer, and ordinary moments become unforgettable memories.</p>
+   <div class="rule"></div>
+   <div class="signature">With warm wishes · Ayush Chandra Joshi</div>
+   <div class="share-row">
+    <button class="share" id="whatsapp">Send this wish ↗</button>
+    <button class="share copy" id="copy">Copy greeting</button>
+   </div>
+  </div>
+  <div class="bottom-note"><span>HAPPY NEW YEAR</span><span>01 / 01 / 2027</span></div>
+ </section>
+</main>
+<script>
+const intro=document.getElementById('intro'),main=document.getElementById('main');
+document.getElementById('enter').addEventListener('click',()=>{intro.classList.add('hide');main.classList.add('visible');setTimeout(()=>intro.remove(),1000)});
+const greeting='Happy New Year 2027!\\n\\nMay this year be your most beautiful chapter yet. May the days ahead bring you peace in your heart, light in your path, strength for every challenge and countless reasons to smile. May new opportunities find you, dreams move closer, and ordinary moments become unforgettable memories.\\n\\nWith warm wishes,\\nAyush Chandra Joshi';
+document.getElementById('whatsapp').addEventListener('click',()=>{location.href='https://wa.me/?text='+encodeURIComponent(greeting)});
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(greeting);document.getElementById('copy').textContent='Copied ✓';setTimeout(()=>document.getElementById('copy').textContent='Copy greeting',1800)}catch(e){const t=document.createElement('textarea');t.value=greeting;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();document.getElementById('copy').textContent='Copied ✓'}});
+</script>
+</body>
+</html>
